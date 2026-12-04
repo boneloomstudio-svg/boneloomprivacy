@@ -42,7 +42,8 @@ Effective date: 4 December 2026</p>
 See also our <a href="terms/">Terms of Service</a>.</p>
 
 <div class="box">
-  <strong>The short version.</strong> Smackyard has no accounts, and we never know who you are. Your
+  <strong>The short version.</strong> Smackyard signs you in with Google Play Games, so your purchases can follow you to a new
+  phone. We keep no account of our own and never see your name or email address. Your
   fighters and your progress stay on your phone. The first time you play, the game asks whether you want
   to send anonymous game stats and crash reports; only if you say yes do they go to PostHog and Firebase
   Crashlytics, and you can change your mind in Settings. The game can show
@@ -59,7 +60,7 @@ Chiriquí, Panama. In this policy, "we" and "us" mean Boneloom Studio. You can r
 <a href="mailto:boneloomstudio@gmail.com">boneloomstudio@gmail.com</a>.</p>
 
 <h2>Your game stays on your phone</h2>
-<p>We run no servers of our own, and there is no sign-up or sign-in. We do not know who you are.</p>
+<p>We run no servers of our own, and there is no sign-up. We never see your name or email address.</p>
 <ul>
   <li><strong>Your game is saved on your phone.</strong> Your fighters, coins, items and progress are
     kept in the game's private storage on your device. They are never sent to us.</li>
@@ -71,6 +72,15 @@ Chiriquí, Panama. In this policy, "we" and "us" mean Boneloom Studio. You can r
   <li><strong>No access to your phone's private things.</strong> The game does not ask for your
     camera, microphone, contacts, photos, files or precise (GPS) location.</li>
 </ul>
+
+<h2 id="signin">Google Play Games sign-in</h2>
+<p>When the game opens, Google Play Games signs you in, with no password to type. Google gives the
+game a <strong>player ID</strong> made only for Smackyard. The game sends that ID to RevenueCat (see
+Purchases, below), so your purchases are kept under it: to give them back on a new phone and to apply
+the monthly spending limit. The game does not ask Google for your name, email address or picture, and
+we keep no copy of the ID ourselves. If you are not signed in, the game works the same, and purchases
+stay with that installation. Google's own policy applies to Play Games
+(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
 
 <h2 id="stats">Game stats and crash reports (only if you say yes)</h2>
 <p>The first time you open Smackyard, it asks: <em>"Send anonymous game stats and crash reports?"</em>
@@ -125,7 +135,8 @@ and passes that renew until you cancel them. All of them are bought through
   <li><strong>RevenueCat:</strong> we use RevenueCat, a purchase service, to check purchases with
     Google Play and to tell the game what you own. RevenueCat receives your purchase history in this
     game (what was bought, when it was bought or renewed, the price and currency, the store country,
-    and Google's purchase token), an anonymous ID it creates for this installation of the game, and
+    and Google's purchase token), your Play Games player ID (or, if you are not signed in, an anonymous
+    ID it creates for this installation of the game), and
     basic device and app information (Android version, app version). It does not receive your
     name or your email address.</li>
   <li><strong>Why:</strong> to give you what you bought, to restore it on a new phone, and to know
@@ -140,8 +151,8 @@ you and to improve the game.</p>
 
 <h2>What we do not do</h2>
 <ul>
-  <li><strong>No accounts.</strong> There is no sign-up or sign-in, and the game never asks for your
-    name, email address or phone number.</li>
+  <li><strong>No accounts of our own.</strong> Sign-in is through Google Play Games only, and the game
+    never asks for your name, email address or phone number.</li>
   <li><strong>No stats without your yes.</strong> Game stats and crash reports are sent only if you
     say yes, and they are never linked to your name, your email or your advertising ID.</li>
   <li><strong>No selling.</strong> We do not sell your information. The only companies that receive
@@ -171,18 +182,24 @@ save stays on your phone until you clear the game's storage or uninstall the gam
   <li><strong>Not watching ads.</strong> Ads only play when you tap to watch one. If you never tap,
     you never see one.</li>
   <li><strong>Ad personalisation and your advertising ID:</strong> turn personalised ads off, or
-    reset or delete your advertising ID, in your phone's settings (see the Ads section above).</li>
+    reset or delete your advertising ID, in your phone's settings (see the Ads section above). Where
+    the game asked for your ad choice (for example in Europe), change it any time in the game's
+    Settings, under <strong>Ad choices</strong>.</li>
   <li><strong>Uninstalling Smackyard</strong> stops all collection and removes the game's data from
     your phone, including your save.</li>
   <li><strong>Questions or requests</strong> about your information: email us at the address above
-    and we will help. Because there are no accounts, we do not know who you are unless you tell us.
+    and we will help. We do not know your name or email address unless you tell us.
     For information held by Google or RevenueCat, we will point you to the right place.</li>
 </ul>
 
 <h2 id="delete">Delete your data</h2>
-<p>Because Smackyard has no accounts, almost nothing about you is kept anywhere. Here is how to remove
-what there is:</p>
+<p>Very little about you is kept anywhere. You can delete it from inside the game, or without the game:</p>
 <ul>
+  <li><strong>In the game:</strong> open Settings and tap <strong>Delete data</strong>. This deletes your
+    save, fighters, progress and settings from your phone at once (it cannot be undone), and opens an
+    email to us with your Play Games player ID and your stats ID already filled in. Send it, and within 30
+    days we delete your purchase record at RevenueCat and your game stats at PostHog. Things you bought
+    stay yours in Google Play: if you play again, they come back.</li>
   <li><strong>Your game on your phone:</strong> uninstall Smackyard, or clear its storage in Android
     (Settings, then Apps, then Smackyard, then Storage, then Clear data). This deletes your save, fighters
     and progress from the phone. It cannot be undone.</li>
@@ -192,16 +209,17 @@ what there is:</p>
     can also review and delete Google's ad activity for your Google account at
     <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
   <li><strong>Game stats and crash reports:</strong> switch <strong>Game stats</strong> off in the game's
-    Settings to stop them. Those already sent carry only a random number, never anything that says who you
-    are, so we cannot pick out yours; they are deleted on their own (stats after one year, crash reports
+    Settings to stop them. Those already sent carry only a random stats ID, never anything that says who you
+    are. If you send us that ID (the in-game <strong>Delete data</strong> email includes it), we delete
+    them; otherwise they are deleted on their own (stats after one year, crash reports
     after 90 days). Clearing the game's storage or uninstalling also deletes the random number from your
     phone.</li>
   <li><strong>Anything we hold, and purchase records:</strong> email
     <a href="mailto:boneloomstudio@gmail.com?subject=Delete%20my%20data">boneloomstudio@gmail.com</a>
     with the subject "Delete my data". We will delete any emails you sent us. If you bought something,
-    include the Google Play order number from Google's receipt email, and we will ask RevenueCat to delete
-    the purchase records linked to it. Google keeps its own payment records under its policies, in your
-    Google account. We answer within 30 days. Because there are no accounts, we may ask for a detail (such
+    include your Play Games player ID (the in-game email fills it in) or the Google Play order number from
+    Google's receipt email, and we will delete the purchase records linked to it at RevenueCat. Google keeps its own payment records under its policies, in your
+    Google account. We answer within 30 days. We may ask for a detail (such
     as the email address you wrote from) to be sure we delete the right information.</li>
 </ul>
 
