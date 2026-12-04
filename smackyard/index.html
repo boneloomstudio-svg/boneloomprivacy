@@ -37,13 +37,15 @@
 <h1><span>Smackyard</span> Privacy Policy</h1>
 <p class="meta">Game: Smackyard for Android (package <code>com.smackyard.game</code>)<br>
 Made by Boneloom Studio<br>
-Effective date: 16 November 2026</p>
+Effective date: 4 December 2026</p>
 <p class="langs"><strong>English</strong> · <a href="es/">Español</a><br>
 See also our <a href="terms/">Terms of Service</a>.</p>
 
 <div class="box">
-  <strong>The short version.</strong> Smackyard has no accounts, and we, the people who make it,
-  collect nothing about you. Your fighters and your progress stay on your phone. The game can show
+  <strong>The short version.</strong> Smackyard has no accounts, and we never know who you are. Your
+  fighters and your progress stay on your phone. The first time you play, the game asks whether you want
+  to send anonymous game stats and crash reports; only if you say yes do they go to PostHog and Firebase
+  Crashlytics, and you can change your mind in Settings. The game can show
   ads, and only when you tap a button to watch one. The ads come from Google AdMob, and to show them
   Google receives your phone's advertising ID, a rough idea of where you are (worked out from your
   internet address) and some technical information. If you buy something, Google Play takes the
@@ -56,9 +58,8 @@ See also our <a href="terms/">Terms of Service</a>.</p>
 Chiriquí, Panama. In this policy, "we" and "us" mean Boneloom Studio. You can reach us at
 <a href="mailto:boneloomstudio@gmail.com">boneloomstudio@gmail.com</a>.</p>
 
-<h2>What we collect ourselves: nothing</h2>
-<p>We have no servers that receive information from the game, and there is no sign-up or sign-in.
-We do not know who you are.</p>
+<h2>Your game stays on your phone</h2>
+<p>We run no servers of our own, and there is no sign-up or sign-in. We do not know who you are.</p>
 <ul>
   <li><strong>Your game is saved on your phone.</strong> Your fighters, coins, items and progress are
     kept in the game's private storage on your device. They are never sent to us.</li>
@@ -70,6 +71,24 @@ We do not know who you are.</p>
   <li><strong>No access to your phone's private things.</strong> The game does not ask for your
     camera, microphone, contacts, photos, files or precise (GPS) location.</li>
 </ul>
+
+<h2 id="stats">Game stats and crash reports (only if you say yes)</h2>
+<p>The first time you open Smackyard, it asks: <em>"Send anonymous game stats and crash reports?"</em>
+with two buttons, <strong>Yes</strong> and <strong>No thanks</strong>. Either answer lets you play the
+whole game. Nothing on this list leaves your phone before you answer, and nothing at all if you say no.
+You can change your answer at any time in the game's Settings (the <strong>Game stats</strong> switch).</p>
+<p>If you say yes, two services help us see how the game is played and fix what breaks:</p>
+<table>
+  <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+  <tr><td><strong>PostHog</strong> (game stats; servers in the United States)</td><td>What happens in the game: a fight ended (which kind of fight, who won, the fighters' kinds and levels, how long it took), a summon, a screen opened, a prize claimed, a reward ad watched, an item bought. With each, how far you are (yard level, rank, fights played, fighters owned), the game's version and language, and a random number made by the game on your phone to tell one installation from another.</td><td>To see how far players get, which fights and events they play, and whether a fighter is too strong or something is broken.</td></tr>
+  <tr><td><strong>Firebase Crashlytics</strong> (crash reports, by Google)</td><td>When the game crashes or hits an error: what went wrong and where in the game's code, the phone's model, Android version, free memory and storage, the game's version, the last few things done in the game before the crash (the same kind of events as above), and an installation ID made by Firebase.</td><td>To find and fix crashes.</td></tr>
+</table>
+<p>Neither service receives your name, email address, contacts, advertising ID or precise location,
+and neither is used for advertising. PostHog is told not to look up where you are from your internet
+address, and we have set it to throw that address away. Firebase's other analytics (Google Analytics)
+are switched off inside the game. You can read the services' own policies at
+<a href="https://posthog.com/privacy">posthog.com/privacy</a> and
+<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
 <h2>Ads (Google AdMob)</h2>
 <p>Smackyard is free, and ads help pay for it. Ads are always your choice: one plays only when you
@@ -123,14 +142,15 @@ you and to improve the game.</p>
 <ul>
   <li><strong>No accounts.</strong> There is no sign-up or sign-in, and the game never asks for your
     name, email address or phone number.</li>
-  <li><strong>No analytics of our own.</strong> We do not track what you do in the game.</li>
+  <li><strong>No stats without your yes.</strong> Game stats and crash reports are sent only if you
+    say yes, and they are never linked to your name, your email or your advertising ID.</li>
   <li><strong>No selling.</strong> We do not sell your information. The only companies that receive
-    anything are the ones named on this page (Google and RevenueCat), for the reasons
+    anything are the ones named on this page (Google, RevenueCat and PostHog), for the reasons
     described here.</li>
 </ul>
 
 <h2>Security</h2>
-<p>Everything sent to Google and RevenueCat is <strong>encrypted in transit</strong> (HTTPS). Your
+<p>Everything sent to Google, RevenueCat and PostHog is <strong>encrypted in transit</strong> (HTTPS). Your
 save is kept in the game's private storage, which other apps on your phone cannot read.</p>
 
 <h2>How long it is kept</h2>
@@ -139,11 +159,15 @@ according to its own privacy policy
 (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Purchase records
 are kept by Google and RevenueCat for as long as a purchase needs them and as long as tax and
 accounting rules require (RevenueCat's policy:
-<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>). Your save stays on your
-phone until you clear the game's storage or uninstall the game.</p>
+<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>). Game stats are kept by
+PostHog for one year and then deleted. Crash reports are kept by Firebase Crashlytics for 90 days. Your
+save stays on your phone until you clear the game's storage or uninstall the game.</p>
 
 <h2>Your choices</h2>
 <ul>
+  <li><strong>Game stats and crash reports:</strong> answer no on the first-start card, or switch
+    <strong>Game stats</strong> off in the game's Settings at any time. From then on nothing more is sent,
+    and stats still waiting on your phone are thrown away.</li>
   <li><strong>Not watching ads.</strong> Ads only play when you tap to watch one. If you never tap,
     you never see one.</li>
   <li><strong>Ad personalisation and your advertising ID:</strong> turn personalised ads off, or
@@ -167,6 +191,11 @@ what there is:</p>
     ID</em> or <em>Delete advertising ID</em>. After that, ads can no longer be linked to the old ID. You
     can also review and delete Google's ad activity for your Google account at
     <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+  <li><strong>Game stats and crash reports:</strong> switch <strong>Game stats</strong> off in the game's
+    Settings to stop them. Those already sent carry only a random number, never anything that says who you
+    are, so we cannot pick out yours; they are deleted on their own (stats after one year, crash reports
+    after 90 days). Clearing the game's storage or uninstalling also deletes the random number from your
+    phone.</li>
   <li><strong>Anything we hold, and purchase records:</strong> email
     <a href="mailto:boneloomstudio@gmail.com?subject=Delete%20my%20data">boneloomstudio@gmail.com</a>
     with the subject "Delete my data". We will delete any emails you sent us. If you bought something,

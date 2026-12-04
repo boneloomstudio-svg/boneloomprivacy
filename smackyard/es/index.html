@@ -37,13 +37,15 @@
 <h1><span>Smackyard</span>: Política de privacidad</h1>
 <p class="meta">Juego: Smackyard para Android (paquete <code>com.smackyard.game</code>)<br>
 Hecho por Boneloom Studio<br>
-Fecha de entrada en vigor: 16 de noviembre de 2026</p>
+Fecha de entrada en vigor: 4 de diciembre de 2026</p>
 <p class="langs"><a href="../">English</a> · <strong>Español</strong><br>
 Consulta también nuestros <a href="../terms/es/">Términos del servicio</a>.</p>
 
 <div class="box">
-  <strong>En pocas palabras.</strong> Smackyard no tiene cuentas, y nosotros, quienes lo hacemos, no
-  recopilamos nada sobre ti. Tus luchadores y tu progreso se quedan en tu teléfono. El juego puede
+  <strong>En pocas palabras.</strong> Smackyard no tiene cuentas, y nunca sabemos quién eres. Tus
+  luchadores y tu progreso se quedan en tu teléfono. La primera vez que juegas, el juego te pregunta si
+  quieres enviar estadísticas anónimas y reportes de fallos; solo si dices que sí van a PostHog y a
+  Firebase Crashlytics, y puedes cambiar de opinión en Ajustes. El juego puede
   mostrar anuncios, y solo cuando tocas un botón para ver uno. Los anuncios vienen de Google AdMob,
   y para mostrarlos Google recibe el ID de publicidad de tu teléfono, una idea aproximada de dónde
   estás (calculada a partir de tu dirección de internet) y algo de información técnica. Si compras
@@ -56,9 +58,8 @@ Consulta también nuestros <a href="../terms/es/">Términos del servicio</a>.</p
 de Chiriquí, Panamá. En esta política, "nosotros" significa Boneloom Studio. Puedes escribirnos a
 <a href="mailto:boneloomstudio@gmail.com">boneloomstudio@gmail.com</a>.</p>
 
-<h2>Lo que recopilamos nosotros: nada</h2>
-<p>No tenemos servidores que reciban información del juego, y no hay registro ni inicio de sesión.
-No sabemos quién eres.</p>
+<h2>Tu partida se queda en tu teléfono</h2>
+<p>No tenemos servidores propios, y no hay registro ni inicio de sesión. No sabemos quién eres.</p>
 <ul>
   <li><strong>Tu partida se guarda en tu teléfono.</strong> Tus luchadores, monedas, objetos y
     progreso se guardan en el almacenamiento privado del juego en tu dispositivo. Nunca se nos
@@ -72,6 +73,25 @@ No sabemos quién eres.</p>
   <li><strong>Sin acceso a las cosas privadas de tu teléfono.</strong> El juego no pide tu cámara,
     micrófono, contactos, fotos, archivos ni tu ubicación precisa (GPS).</li>
 </ul>
+
+<h2 id="estadisticas">Estadísticas del juego y reportes de fallos (solo si dices que sí)</h2>
+<p>La primera vez que abres Smackyard, te pregunta: <em>"¿Enviar estadísticas anónimas y reportes de
+fallos?"</em> con dos botones, <strong>Sí</strong> y <strong>No, gracias</strong>. Con cualquiera de las
+dos respuestas puedes jugar todo el juego. Nada de esta lista sale de tu teléfono antes de que respondas,
+y nada en absoluto si dices que no. Puedes cambiar tu respuesta cuando quieras en los Ajustes del juego
+(el interruptor <strong>Estadísticas</strong>).</p>
+<p>Si dices que sí, dos servicios nos ayudan a ver cómo se juega y a arreglar lo que falla:</p>
+<table>
+  <tr><th>Servicio</th><th>Qué recibe</th><th>Para qué</th></tr>
+  <tr><td><strong>PostHog</strong> (estadísticas del juego; servidores en Estados Unidos)</td><td>Lo que pasa en el juego: terminó una pelea (qué tipo de pelea, quién ganó, el tipo y nivel de los luchadores, cuánto duró), una invocación, una pantalla abierta, un premio reclamado, un anuncio con recompensa visto, un objeto comprado. Con cada uno, cuánto has avanzado (nivel del patio, rango, peleas jugadas, luchadores que tienes), la versión y el idioma del juego, y un número al azar que el juego crea en tu teléfono para distinguir una instalación de otra.</td><td>Para ver hasta dónde llegan los jugadores, qué peleas y eventos juegan, y si un luchador es demasiado fuerte o algo está roto.</td></tr>
+  <tr><td><strong>Firebase Crashlytics</strong> (reportes de fallos, de Google)</td><td>Cuando el juego se cierra por un fallo o tiene un error: qué salió mal y en qué parte del código, el modelo del teléfono, la versión de Android, la memoria y el almacenamiento libres, la versión del juego, las últimas cosas que se hicieron en el juego antes del fallo (eventos como los de arriba) y un ID de instalación creado por Firebase.</td><td>Para encontrar y arreglar fallos.</td></tr>
+</table>
+<p>Ninguno de los dos servicios recibe tu nombre, correo, contactos, ID de publicidad ni tu ubicación
+precisa, y ninguno se usa para publicidad. A PostHog se le indica que no calcule dónde estás a partir de
+tu dirección de internet, y lo hemos configurado para que descarte esa dirección. Las otras analíticas de
+Firebase (Google Analytics) están desactivadas dentro del juego. Puedes leer las políticas de estos
+servicios en <a href="https://posthog.com/privacy">posthog.com/privacy</a> y
+<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
 <h2>Anuncios (Google AdMob)</h2>
 <p>Smackyard es gratis, y los anuncios ayudan a pagarlo. Los anuncios siempre son tu decisión: uno
@@ -126,15 +146,16 @@ responderte y para mejorar el juego.</p>
 <ul>
   <li><strong>Sin cuentas.</strong> No hay registro ni inicio de sesión, y el juego nunca te pide tu
     nombre, correo electrónico ni número de teléfono.</li>
-  <li><strong>Sin analíticas propias.</strong> No hacemos seguimiento de lo que haces en el
-    juego.</li>
+  <li><strong>Sin estadísticas sin tu sí.</strong> Las estadísticas del juego y los reportes de
+    fallos solo se envían si dices que sí, y nunca se vinculan a tu nombre, tu correo ni tu ID de
+    publicidad.</li>
   <li><strong>Sin ventas.</strong> No vendemos tu información. Las únicas empresas que reciben algo
-    son las que se nombran en esta página (Google y RevenueCat), para los fines que aquí se
+    son las que se nombran en esta página (Google, RevenueCat y PostHog), para los fines que aquí se
     describen.</li>
 </ul>
 
 <h2>Seguridad</h2>
-<p>Todo lo que se envía a Google y a RevenueCat va <strong>cifrado en tránsito</strong> (HTTPS). Tu
+<p>Todo lo que se envía a Google, a RevenueCat y a PostHog va <strong>cifrado en tránsito</strong> (HTTPS). Tu
 partida se guarda en el almacenamiento privado del juego, que otras apps de tu teléfono no pueden
 leer.</p>
 
@@ -144,11 +165,16 @@ publicitaria según su propia política de privacidad
 (<a href="https://policies.google.com/privacy?hl=es">policies.google.com/privacy</a>). Google y
 RevenueCat conservan los registros de compra mientras una compra los necesite y mientras lo exijan
 las normas fiscales y contables (política de RevenueCat:
-<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>). Tu partida se queda en tu
-teléfono hasta que borres el almacenamiento del juego o lo desinstales.</p>
+<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>). PostHog conserva las
+estadísticas del juego durante un año y luego las borra. Firebase Crashlytics conserva los reportes de
+fallos durante 90 días. Tu partida se queda en tu teléfono hasta que borres el almacenamiento del juego o
+lo desinstales.</p>
 
 <h2>Tus opciones</h2>
 <ul>
+  <li><strong>Estadísticas y reportes de fallos:</strong> responde que no en la tarjeta del primer
+    inicio, o apaga <strong>Estadísticas</strong> en los Ajustes del juego cuando quieras. Desde ese momento
+    no se envía nada más, y las estadísticas que aún esperaban en tu teléfono se descartan.</li>
   <li><strong>No ver anuncios.</strong> Los anuncios solo se reproducen cuando tocas para ver uno.
     Si nunca tocas, nunca verás uno.</li>
   <li><strong>Personalización de anuncios e ID de publicidad:</strong> desactiva los anuncios
@@ -174,6 +200,11 @@ que haya:</p>
     anuncios ya no se pueden relacionar con el ID anterior. También puedes revisar y borrar la actividad
     publicitaria de Google de tu cuenta de Google en
     <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
+  <li><strong>Estadísticas y reportes de fallos:</strong> apaga <strong>Estadísticas</strong> en los
+    Ajustes del juego para detenerlos. Los que ya se enviaron solo llevan un número al azar, nunca nada que
+    diga quién eres, así que no podemos distinguir los tuyos; se borran solos (las estadísticas al cabo de
+    un año, los reportes de fallos a los 90 días). Borrar el almacenamiento del juego o desinstalarlo
+    también borra ese número de tu teléfono.</li>
   <li><strong>Lo que nosotros tengamos, y los registros de compra:</strong> escribe a
     <a href="mailto:boneloomstudio@gmail.com?subject=Borrar%20mis%20datos">boneloomstudio@gmail.com</a>
     con el asunto "Borrar mis datos". Borraremos los correos que nos hayas enviado. Si compraste algo,
