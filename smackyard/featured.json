@@ -1,0 +1,6 @@
+{
+  "id": "gum_launch",
+  "start": "2026-12-21",
+  "end": "2027-01-04",
+  "bodies": ["Body_Chiclon", "Body_Chews"]
+}
