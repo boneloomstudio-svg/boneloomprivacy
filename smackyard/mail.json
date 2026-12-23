@@ -1,6 +1,27 @@
 {
   "letters": [
     {
+      "id": "launch_welcome_1",
+      "from": "2026-12-21",
+      "until": "2027-01-31",
+      "title": "Launch gift!",
+      "text": "10 summons and 3 Junk Boxes",
+      "body": "Welcome to Smackyard, and thanks for joining the yard!\n\nHere's a little launch gift: 10 Mystery Clods and 3 Junk Boxes. Crack them, dress up your fighters and go smack some rocks.\n\nSee you in the ring!\n- Boneloom Studio",
+      "titleEs": "¡Regalo de lanzamiento!",
+      "textEs": "10 invocaciones y 3 Cajas de Trastos",
+      "bodyEs": "¡Bienvenido a Smackyard y gracias por unirte al patio!\n\nAquí tienes un regalo de lanzamiento: 10 Terrones Misteriosos y 3 Cajas de Trastos. Ábrelos, viste a tus luchadores y ve a darle a esas rocas.\n\n¡Nos vemos en el ring!\n- Boneloom Studio",
+      "gifts": [
+        {
+          "kind": "clod",
+          "amount": 10
+        },
+        {
+          "kind": "box",
+          "amount": 3
+        }
+      ]
+    },
+    {
       "id": "testers_thanks_1",
       "from": "2026-12-05",
       "until": "2026-12-21",
@@ -11,9 +32,18 @@
       "textEs": "Invocaciones y cajas de mi parte",
       "bodyEs": "Gracias por ser de los primeros en jugar Smackyard. Aquí tienes invocaciones y cajas de mi parte: ve por los legendarios y dime qué te parecen las probabilidades.\n\n- Michael",
       "gifts": [
-        { "kind": "clod", "amount": 50 },
-        { "kind": "box", "amount": 20 },
-        { "kind": "spirit", "amount": 10 }
+        {
+          "kind": "clod",
+          "amount": 50
+        },
+        {
+          "kind": "box",
+          "amount": 20
+        },
+        {
+          "kind": "spirit",
+          "amount": 10
+        }
       ]
     }
   ]
